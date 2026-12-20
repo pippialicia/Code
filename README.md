@@ -13,4 +13,4 @@ When I was working on my code this summer for about 8-10 weeks, I was experienci
 <img width="4470" height="2820" alt="IMG_1133" src="https://github.com/user-attachments/assets/21b246f3-8cd3-42e6-bdf4-c5a98c499cfd" />
 <img width="3570" height="1469" alt="IMG_1134" src="https://github.com/user-attachments/assets/c277e697-83d8-4894-a69f-0085de0b7996" />
 <img width="1364" height="1170" alt="IMG_1135" src="https://github.com/user-attachments/assets/48d88ede-a0fd-4029-b154-4522776e3423" />
-[Here] (chrome://external-file/Music%20Emotional%20Recognition%20Oral%20Presentation.pdf) is my pdf for my presentation *uploaded as a seperate file*
+I also attached my SCCUR Oral presentation to the README 
